@@ -4,7 +4,7 @@ What do players think about Cyberpunk 2077? This prototype classifies Steam revi
 
 Results
 584 unique English reviews after filtering (539 recommended, 45 not recommended)
-XX% agreement between LLM sentiment and Steam’s recommendation label (balanced sample of 95)
+94.7% agreement between LLM sentiment and Steam’s recommendation label (balanced sample of 95)
 In the sample, negative reviews concentrate on gameplay and bugs; general comments are mostly positive, while story is mixed
 
 Sentiment by topic
